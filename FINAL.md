@@ -1,11 +1,3 @@
-1. **JavaScript** – 10 ta savol (3 ta oson, 4 ta o‘rtacha, 3 ta qiyin)
-2. **Node.js** – 10 ta savol (3 ta oson, 4 ta o‘rtacha, 3 ta qiyin)
-3. **TypeScript** – 10 ta savol (3 ta oson, 4 ta o‘rtacha, 3 ta qiyin)
-
-Har bir bo‘limda kamida 2 tadan **kodlash topshirig‘i** bor. Savollar **tushunishni tekshirishga qaratilgan**, masalan, event loop, closure, typing, async ishlash va h.k.
-
----
-
 ## 🔹 **1. JavaScript Savollari**
 
 ### 🟢 Oson (3 ta)
@@ -647,5 +639,183 @@ INSERT INTO orders (id, user_id, product_id, amount, quantity, created_at) VALUE
 15. Har bir foydalanuvchining har bir sanada nechta buyurtma qilganini chiqaring.
 
 ---
+
+### 1. **NodeJS uchun Security Best Practices**
+
+1. XSS (Cross-Site Scripting) hujumi nima va undan qanday himoyalanish mumkin?
+2. CSRF (Cross-Site Request Forgery) hujumi qanday ishlaydi?
+3. Helmet kutubxonasi nima va NodeJS da qanday ishlatiladi?
+4. Rate limiting nima va uni Express.js da qanday amalga oshirish mumkin?
+5. Input validation nima uchun zarur?
+6. Environment variables xavfsizligini qanday ta’minlash mumkin?
+7. SQL injection hujumidan qanday himoyalanish mumkin?
+8. Secure headers nima va qaysilari eng muhim hisoblanadi?
+9. HTTPS va SSL sertifikatlarini NodeJS da qanday o‘rnatish mumkin?
+10. Password hashing uchun qaysi usullar va kutubxonalar tavsiya etiladi?
+
+---
+
+### 2. **Advanced Event Loop Understanding**
+
+1. NodeJS event loop nima va qanday ishlaydi?
+2. Event loopning asosiy bosqichlari qaysilar?
+3. libuv kutubxonasi nima va uning vazifasi nima?
+4. Macro task va Micro task farqi nimada?
+5. setTimeout va process.nextTick o‘rtasidagi farq nima?
+6. Event loopda “starvation” nima?
+7. Promise nima va event loopga qanday ta’sir qiladi?
+8. I/O operatsiyalar event loopda qanday bajariladi?
+9. Blocking code event loopga qanday ta’sir qiladi?
+10. NodeJS event loopni monitoring qilish uchun qanday vositalar mavjud?
+
+---
+
+### 3. **Streams bo‘yicha Deep Dive**
+
+1. NodeJS streams qanday turlari mavjud?
+2. Readable va Writable streamlar farqi nima?
+3. Duplex va Transform streamlar nima uchun kerak?
+4. Pipe metodi qanday ishlaydi?
+5. Backpressure muammosi nima?
+6. Backpressure qanday hal qilinadi?
+7. Streamni qayerda ishlatish samaraliroq?
+8. Streamlar bilan fayl o‘qish va yozishni qanday amalga oshirish mumkin?
+9. Stream eventlari qanday va ularning vazifalari nimada?
+10. Streamni qanday to‘xtatish yoki bekor qilish mumkin?
+
+---
+
+### 4. **Cluster Module va Load Balancing**
+
+1. NodeJS cluster module nima?
+2. Cluster qanday ishlaydi?
+3. Cluster va PM2 o‘rtasidagi farq nima?
+4. Nega ko‘p yadroli ishlov berish kerak?
+5. Master va Worker jarayonlari nima?
+6. Cluster da jarayonlar o‘rtasida qanday muloqot bo‘ladi?
+7. Load balancing qanday amalga oshiriladi?
+8. Cluster da xatolik yuz berganda nima sodir bo‘ladi?
+9. PM2 nima va uni qanday ishlatish mumkin?
+10. PM2 bilan jarayonlarni monitoring qilish usullari qanday?
+
+---
+
+### 5. **Memory Leak va Performance Tuning**
+
+1. Memory leak nima va NodeJS da qanday yuzaga keladi?
+2. Heap snapshot nima va uni qanday olish mumkin?
+3. Garbage collection NodeJS da qanday ishlaydi?
+4. CPU profiling nima va qachon kerak bo‘ladi?
+5. Performance monitoring uchun qaysi vositalar mavjud?
+6. Memory leakni qanday aniqlash mumkin?
+7. Event listenerlar bilan bog‘liq memory leak qanday yuzaga keladi?
+8. Asinxron kodda memory leak paydo bo‘lishi mumkinmi?
+9. Code profiling jarayoni qanday amalga oshiriladi?
+10. NodeJS ilovasini optimallashtirish uchun qanday amaliy tavsiyalar mavjud?
+
+---
+
+### 6. **Advanced Error Handling and Logging**
+
+1. Centralized logging nima va nima uchun kerak?
+2. Winston kutubxonasi qanday ishlaydi?
+3. Logger darajalari (levels) nimalar?
+4. Error handlingda try-catch bloklarining o‘rni qanday?
+5. Async funksiyalarda xatolarni qanday tutish mumkin?
+6. Express.js da global error handler qanday yoziladi?
+7. Monitoring vositalari (NewRelic, Datadog) nima uchun ishlatiladi?
+8. Loglarda sensitive ma’lumotlarni qanday yashirish mumkin?
+9. Log formatlari qanday bo‘lishi mumkin?
+10. Error tracking va alerting qanday amalga oshiriladi?
+
+---
+
+### 7. **API Rate Limiting and Throttling**
+
+1. API rate limiting nima?
+2. Throttling va debouncing o‘rtasidagi farq nima?
+3. Express.js da rate limitingni qanday joriy qilish mumkin?
+4. Token bucket algoritmi qanday ishlaydi?
+5. Leaky bucket algoritmi haqida qisqacha tushuncha bering.
+6. Rate limiting uchun Redis qanday ishlatiladi?
+7. API Gateway nima va uning vazifasi qanday?
+8. Rate limiting bilan birga authentication qanday amalga oshiriladi?
+9. IP manzillar bo‘yicha limit o‘rnatish mumkinmi?
+10. Rate limiting foydalanuvchi tajribasiga qanday ta’sir qiladi?
+
+---
+
+### 8. **GraphQL Advanced Topics**
+
+1. GraphQL subscriptions nima?
+2. DataLoader kutubxonasi nima va nima uchun kerak?
+3. Schema stitching nima?
+4. GraphQL federation konsepti haqida tushuntiring.
+5. Query va Mutation o‘rtasidagi farq nima?
+6. Nima uchun GraphQL’da n+1 muammosi yuzaga keladi?
+7. Subscriptions qanday ishlaydi?
+8. GraphQL serverni qanday himoya qilish mumkin?
+9. GraphQL da error handling qanday amalga oshiriladi?
+10. REST va GraphQL o‘rtasidagi asosiy farqlar nimalar?
+
+---
+
+### 9. **Real-time Data Handling**
+
+1. WebSocket nima?
+2. Socket.io nima va qanday ishlaydi?
+3. WebRTC texnologiyasi nima uchun ishlatiladi?
+4. WebSocket fallback metodlari qaysilar?
+5. Socket.io da room va namespace tushunchalari nima?
+6. Real-time data handlingda scalabilitiy qanday ta’minlanadi?
+7. Message brokerlar (RabbitMQ, Kafka) roli nima?
+8. WebSocket bilan REST API farqi nimada?
+9. Socket.io da authentication qanday amalga oshiriladi?
+10. Real-time monitoring uchun qanday vositalar mavjud?
+
+---
+
+### 10. **Testing (batafsil)**
+
+1. Unit test nima?
+2. Integration test nima?
+3. End-to-End (E2E) test nima?
+4. Sinon.js nima uchun ishlatiladi?
+5. Mocking va Stubbing o‘rtasidagi farq nima?
+6. Jest da snapshot testing nima?
+7. Test coverage nima va qanday o‘lchanadi?
+8. Test driven development (TDD) nimadan iborat?
+9. Continuous Integration (CI) da testlarning o‘rni qanday?
+10. Testlarni avtomatlashtirish uchun qanday vositalar mavjud?
+
+---
+
+### 11. **DevOps va CI/CD Detallari**
+
+1. Infrastructure as Code nima?
+2. Terraform va Ansible o‘rtasidagi asosiy farq nima?
+3. Kubernetes nima va qanday ishlaydi?
+4. CI/CD jarayoni qanday tashkil qilinadi?
+5. GitHub Actions nima va qanday ishlatiladi?
+6. Docker imajlarini qanday yaratish mumkin?
+7. Blue-Green deployment nima?
+8. Canary deployment nima?
+9. Monitoring va alerting jarayonlarini qanday tashkil qilish mumkin?
+10. DevOpsda avtomatlashtirishning afzalliklari nimada?
+
+---
+
+### 12. **Microservices Architecture**
+
+1. Microservices arxitekturasi nima?
+2. Service Discovery nima va qanday ishlaydi?
+3. API Gateway nima vazifani bajaradi?
+4. Circuit Breaker pattern nima?
+5. Event-driven microservices qanday ishlaydi?
+6. Microservicesda data consistency qanday ta’minlanadi?
+7. Saga pattern nima?
+8. Microservices arxitekturasida loglarni qanday boshqarish mumkin?
+9. Microservicesni test qilishda qanday qiyinchiliklar bo‘ladi?
+10. Monolith va microservices arxitekturasi o‘rtasidagi farqlar nimalar?
 
 
