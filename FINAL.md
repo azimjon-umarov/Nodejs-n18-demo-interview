@@ -1,3 +1,6 @@
+Quyida 250 ta demo interyu savollari 8 oylik reja bo'yicha:
+Ogohlantirish real intervyuda bu yerda bo'lmagan savollar ham bo'lishi mumkin. Shuning uchun tashlab berilgan barcha intervyu savollariga jiddiy qarang faqat bu yerdagi 250 ta emas. Shuningdek Bazi Advanced(Qiyin) darajadagi savollarni bilishingiz shart emas(ammo bilsangiz "competition"da yaxshiroq), Junior postion uchun Oson va o'rtacha darajadagi savollar priritetda bo'lishi lozim.
+
 ## 🔹 **1. JavaScript Savollari**
 
 ### 🟢 Oson (3 ta)
