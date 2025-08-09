@@ -640,6 +640,27 @@ INSERT INTO orders (id, user_id, product_id, amount, quantity, created_at) VALUE
 
 ---
 
+Albatta, oxirgi ikkita savol o‘rniga yangi 3 ta backendga oid universal bonus savollar qo‘shaman:
+
+---
+
+### Yangi 3 ta bonus backend savollar:
+
+1. **REST va GraphQL o‘rtasidagi asosiy farqlar va qaysi holatda qaysi biri yaxshiroq?**
+
+2. **Node.js dagi event loop qanday ishlaydi va u backendda samaradorlikni qanday oshiradi?**
+
+3. **Mikroxizmatlar (Microservices) arxitekturasi nima va monolit arxitekturadan qanday farq qiladi?**
+
+---
+
+1. REST API dizayni va uning asosiy prinsiplari nima?
+2. Middleware nima va Node.js da qanday ishlaydi? Misol keltiring.
+3. JWT (JSON Web Token) va Session o‘rtasidagi farq nima? Qachon qaysi birini tanlash ma'qul?
+4. REST va GraphQL o‘rtasidagi asosiy farqlar va qaysi holatda qaysi biri yaxshiroq?
+5. Node.js dagi event loop qanday ishlaydi va u backendda samaradorlikni qanday oshiradi?
+6. Mikroxizmatlar (Microservices) arxitekturasi nima va monolit arxitekturadan qanday farq qiladi?
+
 ### 1. **NodeJS uchun Security Best Practices**
 
 1. XSS (Cross-Site Scripting) hujumi nima va undan qanday himoyalanish mumkin?
